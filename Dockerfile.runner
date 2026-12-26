@@ -1,0 +1,5 @@
+FROM python:3.11-slim
+RUN pip install --no-cache-dir pytest==8.3.4 coverage==7.6.8
+WORKDIR /work
+ENV PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONDONTWRITEBYTECODE=1
+CMD ["python", "worker.py"]

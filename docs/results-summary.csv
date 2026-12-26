@@ -1,0 +1,5 @@
+﻿run,source_report,function,mode,model,backend,test_count,passed,pending_review,executable_rate,pass_rate,line_percent,branch_percent,branches_total,model_calls,repair_rounds,supplement_rounds,seconds,input_tokens,output_tokens,stop_reason
+paratera-demo,runs/paratera-demo/report.json,clamp,coverage,DeepSeek-V4.1-Flash-1214,docker,10,10,0,1.0,1.0,100.0,100.0,6,1,0,0,9.485,732,1277,coverage_target
+real-bug-01,runs/real-bug-01/report.json,buggy_absolute,repair,DeepSeek-V4.1-Flash-1214,docker,5,2,3,1.0,0.4,100.0,N/A,0,1,0,0,6.813,575,634,mode_complete
+real-name-01,runs/real-name-01/report.json,normalize_name,coverage,DeepSeek-V4.1-Flash-1214,docker,9,9,0,1.0,1.0,100.0,100.0,2,1,0,0,7.984,621,925,coverage_target
+real-even-01,runs/real-even-01/report.json,unique_even,coverage,DeepSeek-V4.1-Flash-1214,docker,12,12,0,1.0,1.0,100.0,100.0,4,1,0,0,9.047,665,1379,coverage_target

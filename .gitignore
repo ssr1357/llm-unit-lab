@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.coverage*
+*.egg-info/
+.venv/
+dist/
+build/
+runs/
+.env
+api-config.local.ps1

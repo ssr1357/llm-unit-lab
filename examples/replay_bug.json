@@ -1,0 +1,6 @@
+[
+  {"tests": [
+    {"name": "test_negative", "code": "def test_negative():\n    assert target(-3) == 3", "scenario": "负数应返回正的绝对值", "evidence": {"source": "docstring", "quote": "Return the nonnegative absolute value of the input"}},
+    {"name": "test_positive", "code": "def test_positive():\n    assert target(3) == 3", "scenario": "正数保持不变", "evidence": {"source": "docstring", "quote": "Return the nonnegative absolute value of the input"}}
+  ]}
+]

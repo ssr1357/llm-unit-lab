@@ -1,0 +1,10 @@
+[
+  {"tests": [{"name": "test_middle", "code": "def test_middle():\n    assert target(5, 0, 10) == expected_value", "scenario": "区间内部", "evidence": {"source": "docstring", "quote": "otherwise value"}}]},
+  {"tests": [{"name": "test_middle", "code": "def test_middle():\n    assert target(5, 0, 10) == 5", "scenario": "区间内部", "evidence": {"source": "docstring", "quote": "otherwise value"}}]},
+  {"tests": [
+    {"name": "test_below", "code": "def test_below():\n    assert target(-1, 0, 10) == 0", "scenario": "小于下界", "evidence": {"source": "docstring", "quote": "Return lower if value < lower"}},
+    {"name": "test_above", "code": "def test_above():\n    assert target(11, 0, 10) == 10", "scenario": "大于上界", "evidence": {"source": "docstring", "quote": "upper if value > upper"}},
+    {"name": "test_invalid_bounds", "code": "def test_invalid_bounds():\n    with pytest.raises(ValueError):\n        target(5, 10, 0)", "scenario": "非法区间异常", "evidence": {"source": "docstring", "quote": "Raise ValueError if lower > upper"}},
+    {"name": "test_equal_bounds", "code": "def test_equal_bounds():\n    assert target(3, 3, 3) == 3", "scenario": "上下界重合", "evidence": {"source": "docstring", "quote": "otherwise value"}}
+  ]}
+]
