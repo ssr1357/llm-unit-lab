@@ -27,7 +27,6 @@
 需要 Python 3.11+。使用同一个 Python 环境安装和运行，避免混用 Miniconda 与系统解释器。
 
 ```powershell
-cd "E:\作业-大四上\模型驱动开发"
 python --version
 python -m pip install -e .
 python -m unitlab --help
