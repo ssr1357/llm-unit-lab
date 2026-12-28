@@ -1,0 +1,4 @@
+mode,responses,repairs,supplements,tests,passed,linked_passed,raw_lines,total_lines,raw_branches,total_branches,eligible_available,eligible_lines,eligible_branches,eligible_line_pct,eligible_branch_pct,failure_category,stop_reason
+once,1,0,0,1,0,0,5,8,3,6,0,,,0,0,test_construction,mode_complete
+repair,2,1,0,1,1,1,5,8,3,6,1,5,3,62.5,50.0,,mode_complete
+coverage,3,1,1,5,5,5,8,8,6,6,1,8,6,100.0,100.0,,coverage_target

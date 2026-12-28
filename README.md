@@ -4,6 +4,7 @@
 
 **模型接入仅保留云端 API（默认）与离线回放，无需下载本地模型。** 测试执行默认采用 Docker；`--backend local` 是可信代码的本地执行模式，与模型推理无关。
 
+- [测试生成与反馈机制](docs/research/README.md) · [相关工作](docs/research/RELATED_WORK.md) · [离线对照与复现](docs/research/experiments/README.md)
 - [现有结果汇总与分析](docs/RESULTS.md)
 - [保留的原始结果索引](runs/README.md)
 - [API 配置模板](api-config.example.ps1)
@@ -245,6 +246,7 @@ flowchart TD
 unitlab/                  分析、模型接口、审核、执行、迭代、CLI
 tests/                    自动化回归测试
 examples/                 示例函数与回放响应
+docs/research/            方法、相关工作、离线对照及复现数据
 docs/RESULTS.md            结果分析和证据索引
 docs/results-summary.csv  真实运行指标汇总
 runs/                     保留的原始实验结果

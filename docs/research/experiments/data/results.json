@@ -1,0 +1,299 @@
+{
+  "reference_revision": "d93e83b019ee8ae2ec336dfa02ff54305ddb519a",
+  "source_digest": "de394b578c7d28e64cfc24dcc4f43c9f13d1a3fa27db93b3d16ffe79097c2a8b",
+  "python": "3.12.14",
+  "pytest": "8.3.4",
+  "coverage": "7.6.8",
+  "memory_mb": 524288,
+  "mode": "once",
+  "provider": "replay",
+  "backend": "local",
+  "runs": [
+    {
+      "function": "clamp",
+      "variant": "base",
+      "suite": "range",
+      "tests": 5,
+      "passed": 5,
+      "detected": false,
+      "linked_passed": 5,
+      "lines": 8,
+      "total_lines": 8,
+      "branches": 6,
+      "total_branches": 6,
+      "failures": []
+    },
+    {
+      "function": "clamp",
+      "variant": "base",
+      "suite": "exact",
+      "tests": 5,
+      "passed": 5,
+      "detected": false,
+      "linked_passed": 5,
+      "lines": 8,
+      "total_lines": 8,
+      "branches": 6,
+      "total_branches": 6,
+      "failures": []
+    },
+    {
+      "function": "clamp",
+      "variant": "M1",
+      "suite": "range",
+      "tests": 5,
+      "passed": 5,
+      "detected": false,
+      "linked_passed": 5,
+      "lines": 8,
+      "total_lines": 8,
+      "branches": 6,
+      "total_branches": 6,
+      "failures": []
+    },
+    {
+      "function": "clamp",
+      "variant": "M1",
+      "suite": "exact",
+      "tests": 5,
+      "passed": 4,
+      "detected": true,
+      "linked_passed": 4,
+      "lines": 8,
+      "total_lines": 8,
+      "branches": 6,
+      "total_branches": 6,
+      "failures": [
+        {
+          "test": "test_below",
+          "category": "assertion_review",
+          "exception": "AssertionError"
+        }
+      ]
+    },
+    {
+      "function": "clamp",
+      "variant": "M2",
+      "suite": "range",
+      "tests": 5,
+      "passed": 5,
+      "detected": false,
+      "linked_passed": 5,
+      "lines": 8,
+      "total_lines": 8,
+      "branches": 6,
+      "total_branches": 6,
+      "failures": []
+    },
+    {
+      "function": "clamp",
+      "variant": "M2",
+      "suite": "exact",
+      "tests": 5,
+      "passed": 4,
+      "detected": true,
+      "linked_passed": 4,
+      "lines": 8,
+      "total_lines": 8,
+      "branches": 6,
+      "total_branches": 6,
+      "failures": [
+        {
+          "test": "test_above",
+          "category": "assertion_review",
+          "exception": "AssertionError"
+        }
+      ]
+    },
+    {
+      "function": "clamp",
+      "variant": "M3",
+      "suite": "range",
+      "tests": 5,
+      "passed": 5,
+      "detected": false,
+      "linked_passed": 5,
+      "lines": 8,
+      "total_lines": 8,
+      "branches": 6,
+      "total_branches": 6,
+      "failures": []
+    },
+    {
+      "function": "clamp",
+      "variant": "M3",
+      "suite": "exact",
+      "tests": 5,
+      "passed": 4,
+      "detected": true,
+      "linked_passed": 4,
+      "lines": 8,
+      "total_lines": 8,
+      "branches": 6,
+      "total_branches": 6,
+      "failures": [
+        {
+          "test": "test_middle",
+          "category": "assertion_review",
+          "exception": "AssertionError"
+        }
+      ]
+    },
+    {
+      "function": "clamp",
+      "variant": "M4",
+      "suite": "range",
+      "tests": 5,
+      "passed": 4,
+      "detected": true,
+      "linked_passed": 4,
+      "lines": 8,
+      "total_lines": 8,
+      "branches": 6,
+      "total_branches": 6,
+      "failures": [
+        {
+          "test": "test_below",
+          "category": "assertion_review",
+          "exception": "AssertionError"
+        }
+      ]
+    },
+    {
+      "function": "clamp",
+      "variant": "M4",
+      "suite": "exact",
+      "tests": 5,
+      "passed": 4,
+      "detected": true,
+      "linked_passed": 4,
+      "lines": 8,
+      "total_lines": 8,
+      "branches": 6,
+      "total_branches": 6,
+      "failures": [
+        {
+          "test": "test_below",
+          "category": "assertion_review",
+          "exception": "AssertionError"
+        }
+      ]
+    },
+    {
+      "function": "clamp",
+      "variant": "M5",
+      "suite": "range",
+      "tests": 5,
+      "passed": 4,
+      "detected": true,
+      "linked_passed": 4,
+      "lines": 8,
+      "total_lines": 8,
+      "branches": 6,
+      "total_branches": 6,
+      "failures": [
+        {
+          "test": "test_above",
+          "category": "assertion_review",
+          "exception": "AssertionError"
+        }
+      ]
+    },
+    {
+      "function": "clamp",
+      "variant": "M5",
+      "suite": "exact",
+      "tests": 5,
+      "passed": 4,
+      "detected": true,
+      "linked_passed": 4,
+      "lines": 8,
+      "total_lines": 8,
+      "branches": 6,
+      "total_branches": 6,
+      "failures": [
+        {
+          "test": "test_above",
+          "category": "assertion_review",
+          "exception": "AssertionError"
+        }
+      ]
+    },
+    {
+      "function": "clamp",
+      "variant": "M6",
+      "suite": "range",
+      "tests": 5,
+      "passed": 4,
+      "detected": true,
+      "linked_passed": 4,
+      "lines": 8,
+      "total_lines": 8,
+      "branches": 6,
+      "total_branches": 6,
+      "failures": [
+        {
+          "test": "test_invalid_bounds",
+          "category": "assertion_review",
+          "exception": "Failed"
+        }
+      ]
+    },
+    {
+      "function": "clamp",
+      "variant": "M6",
+      "suite": "exact",
+      "tests": 5,
+      "passed": 4,
+      "detected": true,
+      "linked_passed": 4,
+      "lines": 8,
+      "total_lines": 8,
+      "branches": 6,
+      "total_branches": 6,
+      "failures": [
+        {
+          "test": "test_invalid_bounds",
+          "category": "assertion_review",
+          "exception": "Failed"
+        }
+      ]
+    },
+    {
+      "function": "buggy_absolute",
+      "variant": "original_bug",
+      "suite": "spec",
+      "tests": 1,
+      "passed": 0,
+      "detected": true,
+      "linked_passed": 0,
+      "lines": 2,
+      "total_lines": 2,
+      "branches": 0,
+      "total_branches": 0,
+      "failures": [
+        {
+          "test": "test_negative",
+          "category": "assertion_review",
+          "exception": "AssertionError"
+        }
+      ]
+    },
+    {
+      "function": "buggy_absolute",
+      "variant": "original_bug",
+      "suite": "mirrors_bug",
+      "tests": 1,
+      "passed": 1,
+      "detected": false,
+      "linked_passed": 1,
+      "lines": 2,
+      "total_lines": 2,
+      "branches": 0,
+      "total_branches": 0,
+      "failures": []
+    }
+  ],
+  "range_detected": 3,
+  "exact_detected": 6
+}
