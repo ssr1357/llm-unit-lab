@@ -1,0 +1,7 @@
+variant,original,replacement,range_detected,exact_detected
+M1,return lower,return lower + 1,0,1
+M2,return upper,return upper - 1,0,1
+M3,return value,return lower,0,1
+M4,return lower,return lower - 1,1,1
+M5,return upper,return upper + 1,1,1
+M6,"raise ValueError(""lower exceeds upper"")",return value,1,1

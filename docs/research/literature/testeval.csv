@@ -1,0 +1,18 @@
+paper_id,model,baseline_pct,targeted_pct,delta_pp
+R15,GPT-3.5-turbo,66.02,70.40,4.38
+R15,GPT-4,64.90,78.23,13.33
+R15,GPT-4-turbo,65.62,80.77,15.15
+R15,GPT-4o,68.26,80.87,12.61
+R15,GPT-4o-mini,66.12,78.13,12.01
+R15,Gemini-1.0-pro,63.17,68.97,5.80
+R15,CodeLlama 7B,55.14,50.97,-4.17
+R15,CodeLlama 13B,56.26,51.58,-4.68
+R15,CodeLlama 34B,57.48,63.17,5.69
+R15,Llama3 8B,58.70,58.39,-0.31
+R15,Llama3.1 8B,58.80,58.09,-0.71
+R15,Gemma 7B,55.04,56.15,1.11
+R15,Starcoder-2-Instruct 15B,64.60,64.19,-0.41
+R15,DeepSeek-coder 1.3B,53.41,54.22,0.81
+R15,DeepSeek-coder 6.7B,59.21,66.43,7.22
+R15,DeepSeek-coder 33B,65.92,68.46,2.54
+R15,CodeQwen 7B,65.31,65.82,0.51
